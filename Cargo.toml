@@ -1,0 +1,16 @@
+[package]
+name = "mcp-token-diff"
+version = "0.1.0"
+edition = "2021"
+description = "Measure how many context tokens MCP servers add before your agent reasons"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tiktoken-rs = "0.6"
+ureq = { version = "2.12", features = ["json"] }
+
+[dev-dependencies]
+tempfile = "3"
